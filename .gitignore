@@ -1,0 +1,12 @@
+bin/
+obj/
+build/
+build-mingw/
+dist/
+tests/EyeUnlock.Core.Tests/TestData/faces/
+*.user
+.vs/
+
+# ready-made app from the zip (300 MB); only its tile DLL is needed, for build.ps1 -UsePrebuiltTile
+EyeUnlock-windows-x64/*
+!EyeUnlock-windows-x64/EyeUnlockProvider.dll

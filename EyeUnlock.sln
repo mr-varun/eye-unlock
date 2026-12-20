@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{3C0D1841-76C6-4960-98F4-D88CBAAC93AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EyeUnlock.Core", "src\EyeUnlock.Core\EyeUnlock.Core.csproj", "{C2777C84-644E-48FD-887F-925B5CC1411A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{C75D5291-8288-42A7-AAC4-38550E1E8BCC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EyeUnlock.Core.Tests", "tests\EyeUnlock.Core.Tests\EyeUnlock.Core.Tests.csproj", "{15DD65BD-0604-4104-A715-A190CFF74014}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EyeUnlock.Service", "src\EyeUnlock.Service\EyeUnlock.Service.csproj", "{7DC47F75-8EFD-4B32-94F5-64D5CEE6134A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EyeUnlock.Setup", "src\EyeUnlock.Setup\EyeUnlock.Setup.csproj", "{C5BA601D-46A4-43EE-AB45-54E9002F416E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EyeUnlock.Tray", "src\EyeUnlock.Tray\EyeUnlock.Tray.csproj", "{A83393DC-42FB-4137-818F-1A6C03958118}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C2777C84-644E-48FD-887F-925B5CC1411A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2777C84-644E-48FD-887F-925B5CC1411A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2777C84-644E-48FD-887F-925B5CC1411A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2777C84-644E-48FD-887F-925B5CC1411A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{15DD65BD-0604-4104-A715-A190CFF74014}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15DD65BD-0604-4104-A715-A190CFF74014}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15DD65BD-0604-4104-A715-A190CFF74014}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15DD65BD-0604-4104-A715-A190CFF74014}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DC47F75-8EFD-4B32-94F5-64D5CEE6134A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DC47F75-8EFD-4B32-94F5-64D5CEE6134A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DC47F75-8EFD-4B32-94F5-64D5CEE6134A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DC47F75-8EFD-4B32-94F5-64D5CEE6134A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5BA601D-46A4-43EE-AB45-54E9002F416E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5BA601D-46A4-43EE-AB45-54E9002F416E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5BA601D-46A4-43EE-AB45-54E9002F416E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5BA601D-46A4-43EE-AB45-54E9002F416E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A83393DC-42FB-4137-818F-1A6C03958118}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A83393DC-42FB-4137-818F-1A6C03958118}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A83393DC-42FB-4137-818F-1A6C03958118}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A83393DC-42FB-4137-818F-1A6C03958118}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C2777C84-644E-48FD-887F-925B5CC1411A} = {3C0D1841-76C6-4960-98F4-D88CBAAC93AF}
+		{15DD65BD-0604-4104-A715-A190CFF74014} = {C75D5291-8288-42A7-AAC4-38550E1E8BCC}
+		{7DC47F75-8EFD-4B32-94F5-64D5CEE6134A} = {3C0D1841-76C6-4960-98F4-D88CBAAC93AF}
+		{C5BA601D-46A4-43EE-AB45-54E9002F416E} = {3C0D1841-76C6-4960-98F4-D88CBAAC93AF}
+		{A83393DC-42FB-4137-818F-1A6C03958118} = {3C0D1841-76C6-4960-98F4-D88CBAAC93AF}
+	EndGlobalSection
+EndGlobal

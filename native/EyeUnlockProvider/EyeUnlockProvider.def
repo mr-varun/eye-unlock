@@ -1,0 +1,4 @@
+LIBRARY EyeUnlockProvider
+EXPORTS
+    DllCanUnloadNow PRIVATE
+    DllGetClassObject PRIVATE

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Windows Forms app written in code only, so it builds with the plain .NET SDK on any OS
+    (EnableWindowsTargeting). Runs as the signed-in user, in the notification area.
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>EyeUnlock.Tray</AssemblyName>
+    <RootNamespace>EyeUnlock.Tray</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>1.0.0</Version>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App.WindowsForms" />
+    <PackageReference Include="OpenCvSharp4.runtime.win" Version="4.14.0.20261127" />
+    <ProjectReference Include="..\EyeUnlock.Core\EyeUnlock.Core.csproj" />
+    <Compile Include="..\Shared\UiHelpers.cs" Link="UiHelpers.cs" />
+  </ItemGroup>
+</Project>

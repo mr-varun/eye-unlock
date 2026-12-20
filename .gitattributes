@@ -1,0 +1,7 @@
+*.sh text eol=lf
+*.cmd text eol=crlf
+*.dll binary
+*.exe binary
+*.onnx binary
+*.t7 binary
+models/*.yaml -text
